@@ -397,7 +397,7 @@ Object.assign(matches, {
             "adrian-quiroga": { name: "Adrián Quiroga", team: "MAYA VIP", goals: 2 },
             "rafael-ponce": { name: "Rafael Ponce", team: "MAYA VIP", goals: 1 },
             "juan-pablo-cruz": { name: "Juan Pablo Cruz", team: "MAYA VIP", goals: 2 },
-            "flores": { name: "Flores", team: "MAYA VIP", shirt: 5, goals: 1 },
+            "flores": { name: "Adil Flores", team: "MAYA VIP", shirt: 5, goals: 1 },
             "jose-luis-cruz": { name: "José Luis Cruz", team: "MAYA VIP", goals: 1 }
         },
         captainSigned: { "OLYMPIC": true, "MAYA VIP": true },
@@ -441,6 +441,76 @@ Object.assign(matches, {
         fines: {
             "FC AMIGOS": { cintillo: 10 },
             "PARADISÍACO FC": { balon: 15, firma: 10 }
+        }
+    },
+    "2026-12-03-1920-MAY-CAR": {
+        round: 9,
+        kickoff: "2026-12-03T19:20:00-04:00",
+        home: "MAYA VIP",
+        away: "CARNICERIA FC",
+        score: [7, 5],
+        status: "finished",
+        players: {
+            "brayan-cruz": { name: "Brayan Cruz", team: "MAYA VIP", goals: 1 },
+            "flores": { name: "Adil Flores", team: "MAYA VIP", shirt: 13, goals: 2 },
+            "wilson-jpurani": { name: "Wilson Jpurani", team: "MAYA VIP", shirt: 16, goals: 1 },
+            "adrian-arteaga": { name: "Adrian Arteaga", team: "MAYA VIP", shirt: 6, goals: 2 },
+            "juan-pablo-cruz": { name: "Juan Pablo Cruz", team: "MAYA VIP", shirt: 2, goals: 1, yellowCards: 1 },
+            "adalid-alanis": { name: "Adalid Alanis", team: "MAYA VIP", shirt: 23, goals: 0 },
+            "edson-alejo": { name: "Edson Alejo", team: "MAYA VIP", shirt: 13, goals: 0 },
+            "ronaldo-aviles": { name: "Ronaldo Avilés", team: "CARNICERIA FC", goals: 1 },
+            "erick-rojas": { name: "Erick Rojas", team: "CARNICERIA FC", goals: 1 },
+            "frank-bautista": { name: "Frank Bautista", team: "CARNICERIA FC", goals: 3 }
+        },
+        captainSigned: { "MAYA VIP": true, "CARNICERIA FC": true },
+        fines: {
+            "MAYA VIP": { amarillas: 5 },
+            "CARNICERIA FC": { cintillo: 10, ponchillos: 15 }
+        }
+    },
+    "2026-12-03-2010-OLY-FRA": {
+        round: 9,
+        kickoff: "2026-12-03T20:10:00-04:00",
+        home: "OLYMPIC",
+        away: "FRANSISQUIÑOS",
+        score: [4, 14],
+        status: "finished",
+        players: {
+            "cristian-pereyra": { name: "Cristian Pereyra", team: "OLYMPIC", goals: 1 },
+            "jorge-luis-penaloza": { name: "Jorge Luis Peñaloza", team: "OLYMPIC", goals: 2 },
+            "richard-anturiano": { name: "Richard Anturiano", team: "OLYMPIC", goals: 1 },
+            "josue-luna": { name: "Josué Luna", team: "FRANSISQUIÑOS", goals: 5 },
+            "roamy-fernandez": { name: "Roamy Fernandez", team: "FRANSISQUIÑOS", goals: 2 },
+            "ignacio-pasquido": { name: "Ignacio Pasquido", team: "FRANSISQUIÑOS", goals: 7 }
+        },
+        captainSigned: { "OLYMPIC": true, "FRANSISQUIÑOS": true },
+        fines: {
+            "OLYMPIC": {},
+            "FRANSISQUIÑOS": {}
+        }
+    },
+    "2026-12-03-2100-FCA-MAY": {
+        round: 9,
+        kickoff: "2026-12-03T21:00:00-04:00",
+        home: "FC AMIGOS",
+        away: "MAYA VIP",
+        score: [8, 11],
+        status: "finished",
+        players: {
+            "sebastian-jaime": { name: "Sebastian Jaime", team: "FC AMIGOS", goals: 3 },
+            "kayke-mendez": { name: "Kayke Mendez", team: "FC AMIGOS", shirt: 36, goals: 1 },
+            "jose-andrade": { name: "José Andrade", team: "FC AMIGOS", goals: 3, yellowCards: 1 },
+            "rodrigo-melgarejo": { name: "Rodrigo Melgarejo", team: "FC AMIGOS", goals: 1 },
+            "adrian-arteaga": { name: "Adrian Arteaga", team: "MAYA VIP", goals: 2 },
+            "rafael-ponce": { name: "Rafael Ponce", team: "MAYA VIP", goals: 2 },
+            "flores": { name: "Adil Flores", team: "MAYA VIP", goals: 2 },
+            "juan-pablo-cruz": { name: "Juan Pablo Cruz", team: "MAYA VIP", goals: 2 },
+            "wilson-jpurani": { name: "Wilson Jpurani", team: "MAYA VIP", goals: 3 }
+        },
+        captainSigned: { "FC AMIGOS": true, "MAYA VIP": true },
+        fines: {
+            "FC AMIGOS": { amarillas: 5 },
+            "MAYA VIP": { cintillo: 10 }
         }
     }
 });
