@@ -12,7 +12,8 @@ const roster = [
     "FRANSISQUIÑOS",
     "FC AMIGOS",
     "CARNICERIA FC",
-    "MAYA VIP"
+    "MAYA VIP",
+    "PIMPON10"
 ];
 
 const teamCrests = {
@@ -334,7 +335,7 @@ Object.assign(matches, {
             "alan-pierola": { name: "Alan Piérola", team: "CARNICERIA FC", goals: 2 },
             "nicolas-rodriguez": { name: "Nicolás Rodríguez", team: "CARNICERIA FC", goals: 1, yellowCards: 1 },
             "ronaldo-aviles": { name: "Ronaldo Avilés", team: "CARNICERIA FC", goals: 2, yellowCards: 1 },
-            "abel-vasquez": { name: "Abel Vásquez", team: "CARNICERIA FC", goals: 0, yellowCards: 1 },
+            "cristian-vasquez": { name: "Cristian Vásquez", team: "CARNICERIA FC", goals: 0, yellowCards: 1 },
             "marvel-luna": { name: "Marvel Luna", team: "FRANSISQUIÑOS", goals: 1 },
             "josue-luna": { name: "Josué Luna", team: "FRANSISQUIÑOS", goals: 1, yellowCards: 1 }
         },
@@ -511,6 +512,144 @@ Object.assign(matches, {
         fines: {
             "FC AMIGOS": { amarillas: 5 },
             "MAYA VIP": { cintillo: 10 }
+        }
+    },
+    "2026-12-08-1920-PAR-MAY": {
+        round: 10,
+        kickoff: "2026-12-08T19:20:00-04:00",
+        home: "PARADISÍACO FC",
+        away: "MAYA VIP",
+        score: [0, 2],
+        status: "finished",
+        players: {
+            "carlos-mendo": { name: "Carlos Mendo", team: "PARADISÍACO FC", goals: 0, yellowCards: 1 },
+            "jose-herrera": { name: "José Herrera", team: "PARADISÍACO FC", shirt: 77, goals: 0 },
+            "adrian-arteaga": { name: "Adrian Arteaga", team: "MAYA VIP", goals: 1 },
+            "juan-pablo-cruz": { name: "Juan Pablo Cruz", team: "MAYA VIP", goals: 1 }
+        },
+        captainSigned: { "PARADISÍACO FC": true, "MAYA VIP": true },
+        fines: {
+            "PARADISÍACO FC": { amarillas: 5, cintillo: 10 },
+            "MAYA VIP": { cintillo: 10, balon: 15, ponchillos: 15 }
+        }
+    },
+    "2026-12-08-2010-CAR-SUD": {
+        round: 10,
+        kickoff: "2026-12-08T20:10:00-04:00",
+        home: "CARNICERIA FC",
+        away: "SUDAMERICANOS",
+        score: [8, 10],
+        status: "finished",
+        players: {
+            "frank-bautista": { name: "Frank Bautista", team: "CARNICERIA FC", goals: 1, yellowCards: 1 },
+            "ronaldo-aviles": { name: "Ronaldo Avilés", team: "CARNICERIA FC", goals: 2 },
+            "erick-rojas": { name: "Erick Rojas", team: "CARNICERIA FC", goals: 5 },
+            "cristian-vasquez": { name: "Cristian Vásquez", team: "CARNICERIA FC", shirt: 7, goals: 0, yellowCards: 1 },
+            "daner-flores": { name: "Daner Flores", team: "SUDAMERICANOS", goals: 2 },
+            "jose-manuel-kama": { name: "José Manuel Kama", team: "SUDAMERICANOS", goals: 3 },
+            "miguel-angel-huanca": { name: "Miguel Ángel Huanca", team: "SUDAMERICANOS", goals: 2 },
+            "emanuel-aguilar": { name: "Emanuel Aguilar", team: "SUDAMERICANOS", goals: 3 }
+        },
+        captainSigned: { "CARNICERIA FC": true, "SUDAMERICANOS": true },
+        fines: {
+            "CARNICERIA FC": { amarillas: 10, cintillo: 10 },
+            "SUDAMERICANOS": {}
+        }
+    },
+    "2026-12-08-2100-MAY-PIM": {
+        round: 10,
+        kickoff: "2026-12-08T21:00:00-04:00",
+        home: "MAYA VIP",
+        away: "PIMPON10",
+        score: [12, 4],
+        status: "finished",
+        players: {
+            "rafael-ponce": { name: "Rafael Ponce", team: "MAYA VIP", goals: 2 },
+            "juan-pablo-cruz": { name: "Juan Pablo Cruz", team: "MAYA VIP", goals: 6 },
+            "adrian-arteaga": { name: "Adrian Arteaga", team: "MAYA VIP", goals: 2 },
+            "wilson-jpurani": { name: "Wilson Jpurani", team: "MAYA VIP", goals: 2 },
+            "adalid-alanis": { name: "Adalid Alanis", team: "MAYA VIP", shirt: 23, goals: 0 },
+            "jorge-salamanca": { name: "Jorge Salamanca", team: "PIMPON10", shirt: 24, goals: 1 },
+            "ruben-vargas": { name: "Ruben Vargas", team: "PIMPON10", shirt: 7, goals: 1, yellowCards: 1 },
+            "miguel-mamani": { name: "Miguel Mamani", team: "PIMPON10", shirt: 13, goals: 1 },
+            "jeferson-huanca": { name: "Jeferson Huanca", team: "PIMPON10", shirt: 9, goals: 1 },
+            "reynaldo-bustamante": { name: "Reynaldo Bustamante", team: "PIMPON10", shirt: 14, goals: 0 },
+            "eddy-beltran": { name: "Eddy Beltrán", team: "PIMPON10", shirt: 6, goals: 0 },
+            "luis-alberto-donaire": { name: "Luis Alberto Donaire", team: "PIMPON10", shirt: 4, goals: 0 },
+            "rodrigo-candia": { name: "Rodrigo Candia", team: "PIMPON10", shirt: 5, goals: 0 },
+            "jonas-tumiri": { name: "Jonas Tumiri", team: "PIMPON10", shirt: 10, goals: 0 },
+            "miguel-fuentes": { name: "Miguel Fuentes", team: "PIMPON10", shirt: 8, goals: 0 }
+        },
+        captainSigned: { "MAYA VIP": true, "PIMPON10": true },
+        fines: {
+            "MAYA VIP": { cintillo: 10, balon: 15, ponchillos: 15 },
+            "PIMPON10": { cintillo: 10, amarillas: 5 }
+        }
+    },
+    "2026-12-10-1920-PIM-FRA": {
+        round: 11,
+        kickoff: "2026-12-10T19:20:00-04:00",
+        home: "PIMPON10",
+        away: "FRANSISQUIÑOS",
+        score: [1, 7],
+        status: "finished",
+        players: {
+            "abel-yucra": { name: "Abel Yucra", team: "PIMPON10", shirt: 7, goals: 1 },
+            "juan-candia": { name: "Juan Candia", team: "PIMPON10", shirt: 10, goals: 0 },
+            "josue-luna": { name: "Josué Luna", team: "FRANSISQUIÑOS", goals: 2 },
+            "daniel-quiroga": { name: "Daniel Quiroga", team: "FRANSISQUIÑOS", goals: 1 },
+            "ignacio-pasquido": { name: "Ignacio Pasquido", team: "FRANSISQUIÑOS", goals: 3 },
+            "camilo-perez": { name: "Camilo Pérez", team: "FRANSISQUIÑOS", shirt: 5, goals: 1 }
+        },
+        captainSigned: { "PIMPON10": true, "FRANSISQUIÑOS": true },
+        fines: {
+            "PIMPON10": { cintillo: 10, balon: 15 },
+            "FRANSISQUIÑOS": {}
+        }
+    },
+    "2026-12-10-2010-GLS-MAY": {
+        round: 11,
+        kickoff: "2026-12-10T20:10:00-04:00",
+        home: "TEAM GLS",
+        away: "MAYA VIP",
+        score: [3, 5],
+        status: "finished",
+        players: {
+            "gonzalo-lozano": { name: "Gonzalo Lozano", team: "TEAM GLS", goals: 1 },
+            "cristian-bautista": { name: "Cristian Bautista", team: "TEAM GLS", goals: 1 },
+            "juan-ledezma": { name: "Juan Ledezma", team: "TEAM GLS", goals: 1 },
+            "ariel-cruz": { name: "Ariel Cruz", team: "MAYA VIP", shirt: 5, goals: 3 },
+            "juan-pablo-cruz": { name: "Juan Pablo Cruz", team: "MAYA VIP", goals: 1 },
+            "wilson-jpurani": { name: "Wilson Jpurani", team: "MAYA VIP", goals: 1 },
+            "kevin-medina": { name: "Kevin Medina", team: "MAYA VIP", shirt: null, goals: 0 }
+        },
+        captainSigned: { "TEAM GLS": true, "MAYA VIP": true },
+        fines: {
+            "TEAM GLS": {},
+            "MAYA VIP": {}
+        }
+    },
+    "2026-12-10-2110-FCA-PIM": {
+        round: 11,
+        kickoff: "2026-12-10T21:10:00-04:00",
+        home: "FC AMIGOS",
+        away: "PIMPON10",
+        score: [10, 4],
+        status: "finished",
+        players: {
+            "sebastian-jaime": { name: "Sebastian Jaime", team: "FC AMIGOS", goals: 3 },
+            "hector-caballero": { name: "Héctor Caballero", team: "FC AMIGOS", shirt: 8, goals: 4 },
+            "sergio-lopez": { name: "Sergio López", team: "FC AMIGOS", shirt: 6, goals: 1 },
+            "jose-andrade": { name: "José Andrade", team: "FC AMIGOS", goals: 2 },
+            "ruben-vargas": { name: "Ruben Vargas", team: "PIMPON10", shirt: 4, goals: 1 },
+            "abel-yucra": { name: "Abel Yucra", team: "PIMPON10", shirt: 7, goals: 1 },
+            "rodrigo-candia": { name: "Rodrigo Candia", team: "PIMPON10", shirt: 8, goals: 1 },
+            "miguel-angel-cuenca": { name: "Miguel Ángel Cuenca", team: "PIMPON10", shirt: 3, goals: 1 }
+        },
+        captainSigned: { "FC AMIGOS": true, "PIMPON10": true },
+        fines: {
+            "FC AMIGOS": {},
+            "PIMPON10": { cintillo: 10, balon: 15 }
         }
     }
 });
