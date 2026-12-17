@@ -11,7 +11,8 @@ const roster = [
     "SUDAMERICANOS",
     "FRANSISQUIÑOS",
     "FC AMIGOS",
-    "CARNICERIA FC"
+    "CARNICERIA FC",
+    "MAYA VIP"
 ];
 
 const teamCrests = {
@@ -378,6 +379,68 @@ Object.assign(matches, {
         fines: {
             "OLYMPIC": {},
             "SUDAMERICANOS": {}
+        }
+    },
+    "2026-12-01-1920-OLY-MAY": {
+        round: 8,
+        kickoff: "2026-12-01T19:20:00-04:00",
+        home: "OLYMPIC",
+        away: "MAYA VIP",
+        score: [4, 7],
+        status: "finished",
+        players: {
+            "richard-anturiano": { name: "Richard Anturiano", team: "OLYMPIC", goals: 1 },
+            "jorge-luis-penaloza": { name: "Jorge Luis Peñaloza", team: "OLYMPIC", goals: 1 },
+            "matias-penaloza": { name: "Matías Peñaloza", team: "OLYMPIC", goals: 1 },
+            "matias-pereyra": { name: "Matías Pereyra", team: "OLYMPIC", goals: 1 },
+            "luis-carlos-fuentes": { name: "Luis Carlos Fuentes", team: "OLYMPIC", goals: 0, yellowCards: 1 },
+            "adrian-quiroga": { name: "Adrián Quiroga", team: "MAYA VIP", goals: 2 },
+            "rafael-ponce": { name: "Rafael Ponce", team: "MAYA VIP", goals: 1 },
+            "juan-pablo-cruz": { name: "Juan Pablo Cruz", team: "MAYA VIP", goals: 2 },
+            "flores": { name: "Flores", team: "MAYA VIP", shirt: 5, goals: 1 },
+            "jose-luis-cruz": { name: "José Luis Cruz", team: "MAYA VIP", goals: 1 }
+        },
+        captainSigned: { "OLYMPIC": true, "MAYA VIP": true },
+        fines: {
+            "OLYMPIC": { amarillas: 5 },
+            "MAYA VIP": { cintillo: 10, balon: 15 }
+        }
+    },
+    "2026-12-01-2020-IND-SUD-WO": {
+        round: 8,
+        kickoff: "2026-12-01T20:20:00-04:00",
+        home: "INDEPENDIENTE",
+        away: "SUDAMERICANOS",
+        status: "walkover",
+        walkoverTeam: "INDEPENDIENTE",
+        fines: {
+            "INDEPENDIENTE": { walkover: 100 }
+        }
+    },
+    "2026-12-01-2100-FCA-PAR": {
+        round: 8,
+        kickoff: "2026-12-01T21:00:00-04:00",
+        home: "FC AMIGOS",
+        away: "PARADISÍACO FC",
+        score: [12, 6],
+        status: "finished",
+        players: {
+            "kayke-mendez": { name: "Kayke Mendez", team: "FC AMIGOS", shirt: 13, goals: 3 },
+            "rodrigo-melgarejo": { name: "Rodrigo Melgarejo", team: "FC AMIGOS", goals: 4 },
+            "sebastian-jaime": { name: "Sebastian Jaime", team: "FC AMIGOS", shirt: 11, goals: 2 },
+            "jose-andrade": { name: "José Andrade", team: "FC AMIGOS", goals: 1 },
+            "juan-pablo-calle": { name: "Juan Pablo Calle", team: "FC AMIGOS", goals: 2 },
+            "edson": { name: "Edson", team: "FC AMIGOS", shirt: 14, goals: 0 },
+            "rodrigo-pahuasi": { name: "Rodrigo Pahuasi", team: "FC AMIGOS", goals: 0 },
+            "walter-terrazas": { name: "Walter Terrazas", team: "PARADISÍACO FC", goals: 1 },
+            "carlos-mendo": { name: "Carlos Mendo", team: "PARADISÍACO FC", goals: 5 },
+            "rodrigo-jorge": { name: "Rodrigo Jorge", team: "PARADISÍACO FC", goals: 0 },
+            "kevin-oropeza": { name: "Kevin Oropeza", team: "PARADISÍACO FC", goals: 0 }
+        },
+        captainSigned: { "FC AMIGOS": true, "PARADISÍACO FC": false },
+        fines: {
+            "FC AMIGOS": { cintillo: 10 },
+            "PARADISÍACO FC": { balon: 15, firma: 10 }
         }
     }
 });
