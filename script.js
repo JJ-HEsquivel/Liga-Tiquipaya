@@ -13,7 +13,8 @@ const roster = [
     "FC AMIGOS",
     "CARNICERIA FC",
     "MAYA VIP",
-    "PIMPON10"
+    "PIMPON10",
+    "NEWELLS"
 ];
 
 const teamCrests = {
@@ -650,6 +651,81 @@ Object.assign(matches, {
         fines: {
             "FC AMIGOS": {},
             "PIMPON10": { cintillo: 10, balon: 15 }
+        }
+    },
+    "2026-12-15-1920-PAR-GLS": {
+        round: 12,
+        kickoff: "2026-12-15T19:20:00-04:00",
+        home: "PARADISÍACO FC",
+        away: "TEAM GLS",
+        score: [7, 2],
+        status: "finished",
+        players: {
+            "oliver-colque": { name: "Oliver Colque", team: "PARADISÍACO FC", shirt: 17, goals: 2, yellowCards: 1 },
+            "jose-herrera": { name: "José Herrera", team: "PARADISÍACO FC", shirt: 77, goals: 5 },
+            "luis-pabon": { name: "Luis Pabón", team: "PARADISÍACO FC", shirt: 12, goals: 0 },
+            "junior-rocha": { name: "Junior Rocha", team: "TEAM GLS", goals: 1 },
+            "juan-ledezma": { name: "Juan Ledezma", team: "TEAM GLS", goals: 1 },
+            "gonzalo-lozano": { name: "Gonzalo Lozano", team: "TEAM GLS", shirt: 33, goals: 0, yellowCards: 1 },
+            "romario-torres": { name: "Romario Torres", team: "TEAM GLS", shirt: null, goals: 0 }
+        },
+        captainSigned: { "PARADISÍACO FC": true, "TEAM GLS": false },
+        fines: {
+            "PARADISÍACO FC": { amarillas: 5 },
+            "TEAM GLS": { amarillas: 5, balon: 15, firma: 10 }
+        }
+    },
+    "2026-12-15-2010-CAR-NEW": {
+        round: 12,
+        kickoff: "2026-12-15T20:10:00-04:00",
+        home: "CARNICERIA FC",
+        away: "NEWELLS",
+        score: [6, 4],
+        status: "finished",
+        players: {
+            "frank-bautista": { name: "Frank Bautista", team: "CARNICERIA FC", goals: 2 },
+            "erick-rojas": { name: "Erick Rojas", team: "CARNICERIA FC", goals: 1, yellowCards: 1 },
+            "ronaldo-aviles": { name: "Ronaldo Avilés", team: "CARNICERIA FC", goals: 2 },
+            "paul-vidal": { name: "Paul Vidal", team: "CARNICERIA FC", shirt: null, goals: 1, yellowCards: 1 },
+            "juan-carlos-rodriguez": { name: "Juan Carlos Rodríguez", team: "NEWELLS", shirt: 9, goals: 1, yellowCards: 1 },
+            "andy-garcia": { name: "Andy García", team: "NEWELLS", shirt: 7, goals: 2 },
+            "jose-miguel-garcia": { name: "José Miguel García", team: "NEWELLS", shirt: null, goals: 1 }, // Dorsal ilegible.
+            "nelson-garcia": { name: "Nelson García", team: "NEWELLS", shirt: 4, goals: 0, yellowCards: 1 },
+            "jair-garcia": { name: "Jair García", team: "NEWELLS", shirt: 13, goals: 0, yellowCards: 1 },
+            "gabriel-rivas": { name: "Gabriel Rivas", team: "NEWELLS", shirt: 23, goals: 0 },
+            "kevin-llusco": { name: "Kevin Llusco", team: "NEWELLS", shirt: 11, goals: 0 },
+            "santiago-medrano": { name: "Santiago Medrano", team: "NEWELLS", shirt: 14, goals: 0 },
+            "juan-medrano": { name: "Juan Medrano", team: "NEWELLS", shirt: 8, goals: 0 },
+            "luis-daniel-jeronimo": { name: "Luis Daniel Jerónimo", team: "NEWELLS", shirt: 3, goals: 0 }
+        },
+        captainSigned: { "CARNICERIA FC": true, "NEWELLS": true },
+        fines: {
+            "CARNICERIA FC": { amarillas: 10, cintillo: 10 },
+            "NEWELLS": { amarillas: 15 }
+        }
+    },
+    "2026-12-15-2100-OLY-PIM": {
+        round: 12,
+        kickoff: "2026-12-15T21:00:00-04:00",
+        home: "OLYMPIC",
+        away: "PIMPON10",
+        score: [6, 8],
+        status: "finished",
+        players: {
+            "jorge-luis-penaloza": { name: "Jorge Luis Peñaloza", team: "OLYMPIC", goals: 3 },
+            "cristian-pereyra": { name: "Cristian Pereyra", team: "OLYMPIC", goals: 1 },
+            "richard-anturiano": { name: "Richard Anturiano", team: "OLYMPIC", goals: 1 },
+            "aldo-penaloza": { name: "Aldo Peñaloza", team: "OLYMPIC", goals: 1 },
+            "luis-alberto-donaire": { name: "Luis Alberto Donaire", team: "PIMPON10", goals: 5 },
+            "eddy-beltran": { name: "Eddy Beltrán", team: "PIMPON10", goals: 1, yellowCards: 1 },
+            "ruben-vargas": { name: "Ruben Vargas", team: "PIMPON10", goals: 1 },
+            "jonas-tumiri": { name: "Jonas Tumiri", team: "PIMPON10", goals: 1 },
+            "miguel-mamani": { name: "Miguel Mamani", team: "PIMPON10", goals: 0, yellowCards: 1 }
+        },
+        captainSigned: { "OLYMPIC": true, "PIMPON10": true },
+        fines: {
+            "OLYMPIC": {},
+            "PIMPON10": { amarillas: 10 }
         }
     }
 });
