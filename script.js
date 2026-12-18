@@ -727,6 +727,75 @@ Object.assign(matches, {
             "OLYMPIC": {},
             "PIMPON10": { amarillas: 10 }
         }
+    },
+    "2026-12-16-1920-NEW-PIM": {
+        round: 13,
+        kickoff: "2026-12-16T19:20:00-04:00",
+        home: "NEWELLS",
+        away: "PIMPON10",
+        score: [8, 3],
+        status: "finished",
+        players: {
+            "nelson-garcia": { name: "Nelson García", team: "NEWELLS", goals: 2 },
+            "jose-miguel-garcia": { name: "José Miguel García", team: "NEWELLS", goals: 3, yellowCards: 1 },
+            "andy-garcia": { name: "Andy García", team: "NEWELLS", goals: 2 },
+            "santiago-medrano": { name: "Santiago Medrano", team: "NEWELLS", goals: 1 },
+            "luis-daniel-jeronimo": { name: "Luis Daniel Jerónimo", team: "NEWELLS", goals: 0 },
+            "eddy-beltran": { name: "Eddy Beltrán", team: "PIMPON10", goals: 2, yellowCards: 1 },
+            "abel-yucra": { name: "Abel Yucra", team: "PIMPON10", goals: 1 },
+            "jeferson-huanca": { name: "Jeferson Huanca", team: "PIMPON10", goals: 0, yellowCards: 1 },
+            "cristian-rocha": { name: "Cristian Rocha", team: "PIMPON10", shirt: 5, goals: 0 }
+        },
+        captainSigned: { "NEWELLS": false, "PIMPON10": false },
+        fines: {
+            "NEWELLS": { amarillas: 5, firma: 10 },
+            "PIMPON10": { amarillas: 10, firma: 10 }
+        }
+    },
+    "2026-12-16-2010-FRA-MAY": {
+        round: 13,
+        kickoff: "2026-12-16T20:10:00-04:00",
+        home: "FRANSISQUIÑOS",
+        away: "MAYA VIP",
+        score: [9, 6],
+        status: "finished",
+        players: {
+            "josue-luna": { name: "Josué Luna", team: "FRANSISQUIÑOS", goals: 3, yellowCards: 1 },
+            "roamy-fernandez": { name: "Roamy Fernandez", team: "FRANSISQUIÑOS", goals: 2 },
+            "marvel-luna": { name: "Marvel Luna", team: "FRANSISQUIÑOS", goals: 4, yellowCards: 1 },
+            "kevin-medina": { name: "Kevin Medina", team: "MAYA VIP", goals: 1 },
+            "rafael-ponce": { name: "Rafael Ponce", team: "MAYA VIP", goals: 3 },
+            "diego-quintero": { name: "Diego Quintero", team: "MAYA VIP", goals: 1 },
+            "brayan-cruz": { name: "Brayan Cruz", team: "MAYA VIP", goals: 1 }
+        },
+        captainSigned: { "FRANSISQUIÑOS": true, "MAYA VIP": true },
+        fines: {
+            "FRANSISQUIÑOS": { amarillas: 10 },
+            "MAYA VIP": { cintillo: 10 }
+        }
+    },
+    "2026-12-16-2100-SUD-NEW": {
+        round: 13,
+        kickoff: "2026-12-16T21:00:00-04:00",
+        home: "SUDAMERICANOS",
+        away: "NEWELLS",
+        score: [5, 5],
+        status: "finished",
+        players: {
+            "jairo-flores": { name: "Jairo Flores", team: "SUDAMERICANOS", goals: 2, yellowCards: 1 },
+            "daner-flores": { name: "Daner Flores", team: "SUDAMERICANOS", goals: 2 },
+            "miguel-angel-huanca": { name: "Miguel Ángel Huanca", team: "SUDAMERICANOS", goals: 1 },
+            "jose-armando-angulo": { name: "José Armando Angulo", team: "SUDAMERICANOS", shirt: 5, goals: 0 },
+            "andy-garcia": { name: "Andy García", team: "NEWELLS", goals: 1 },
+            "jose-miguel-garcia": { name: "José Miguel García", team: "NEWELLS", goals: 2, yellowCards: 1 },
+            "alex-ramos": { name: "Alex Ramos", team: "NEWELLS", shirt: 8, goals: 2 },
+            "nelson-garcia": { name: "Nelson García", team: "NEWELLS", goals: 0, yellowCards: 1 }
+        },
+        captainSigned: { "SUDAMERICANOS": true, "NEWELLS": false },
+        fines: {
+            "SUDAMERICANOS": { amarillas: 5 },
+            "NEWELLS": { amarillas: 10, firma: 10 }
+        }
     }
 });
 
