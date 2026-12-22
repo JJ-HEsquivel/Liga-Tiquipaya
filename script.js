@@ -796,6 +796,83 @@ Object.assign(matches, {
             "SUDAMERICANOS": { amarillas: 5 },
             "NEWELLS": { amarillas: 10, firma: 10 }
         }
+    },
+    "2026-12-17-1920-SUD-MAY-WO": {
+        round: 14,
+        kickoff: "2026-12-17T19:20:00-04:00",
+        home: "SUDAMERICANOS",
+        away: "MAYA VIP",
+        status: "walkover",
+        walkoverTeam: "MAYA VIP",
+        hasArmband: { "SUDAMERICANOS": true, "MAYA VIP": true },
+        hasBall: { "SUDAMERICANOS": true, "MAYA VIP": true },
+        captainSigned: { "SUDAMERICANOS": true, "MAYA VIP": true },
+        fines: { "MAYA VIP": { walkover: 100 } },
+        refereeFeeDue: { "MAYA VIP": 50 }
+    },
+    "2026-12-17-2010-FCA-NEW": {
+        round: 14,
+        kickoff: "2026-12-17T20:10:00-04:00",
+        home: "FC AMIGOS",
+        away: "NEWELLS",
+        score: [5, 3],
+        status: "finished",
+        players: {
+            "rodrigo-melgarejo": { name: "Rodrigo Melgarejo", team: "FC AMIGOS", goals: 1, yellowCards: 1 },
+            "kayke-mendez": { name: "Kayke Méndez", team: "FC AMIGOS", goals: 2 },
+            "sebastian-jaime": { name: "Sebastián Jaime", team: "FC AMIGOS", goals: 0, yellowCards: 1 },
+            "jose-andrade": { name: "José Andrade", team: "FC AMIGOS", goals: 0, redCards: 1 },
+            "jorge-calancho": { name: "Jorge Calancha", team: "FC AMIGOS", goals: 1 },
+            "belmer-mendoza": { name: "Belmer Mendoza", team: "FC AMIGOS", goals: 1 },
+            "rodrigo-pahuasi": { name: "Rodrigo Pahuasi", team: "FC AMIGOS", goals: 0 },
+            "jair-garcia": { name: "Jair García", team: "NEWELLS", goals: 1, yellowCards: 1 },
+            "jose-miguel-garcia": { name: "José Miguel García", team: "NEWELLS", goals: 0, yellowCards: 1, redCards: 1 },
+            "juan-carlos-rodriguez": { name: "Juan Carlos Rodríguez", team: "NEWELLS", goals: 1 },
+            "andy-garcia": { name: "Andy García", team: "NEWELLS", goals: 1 },
+            "nelson-garcia": { name: "Nelson García", team: "NEWELLS", goals: 0 },
+            "luis-daniel-jeronimo": { name: "Luis Daniel Jerónimo", team: "NEWELLS", shirt: null, goals: 0 },
+            "gabriel-rivas": { name: "Gabriel Rivas", team: "NEWELLS", goals: 0 }
+        },
+        hasArmband: { "FC AMIGOS": true, "NEWELLS": false },
+        hasBall: { "FC AMIGOS": true, "NEWELLS": true },
+        captainSigned: { "FC AMIGOS": true, "NEWELLS": true },
+        fines: {
+            "FC AMIGOS": { amarillas: 10, rojas: 20 },
+            // La planilla cobra el balón aunque registra que NEWELLS lo llevó.
+            "NEWELLS": { amarillas: 10, rojas: 20, cintillo: 10, balon: 15 }
+        }
+    },
+    "2026-12-17-2100-PIM-CAR": {
+        round: 14,
+        kickoff: "2026-12-17T21:00:00-04:00",
+        home: "PIMPON10",
+        away: "CARNICERIA FC",
+        score: [10, 13],
+        status: "finished",
+        players: {
+            "eddy-beltran": { name: "Eddy Beltrán", team: "PIMPON10", goals: 4 },
+            "ruben-vargas": { name: "Rubén Vargas", team: "PIMPON10", shirt: null, goals: 4 },
+            "cristian-rocha": { name: "Cristian Rocha", team: "PIMPON10", goals: 2 },
+            "luis-alberto-donaire": { name: "Luis Alberto Donaire", team: "PIMPON10", goals: 0 },
+            "miguel-fuentes": { name: "Miguel Fuentes", team: "PIMPON10", goals: 0 },
+            "jeferson-huanca": { name: "Jeferson Huanca", team: "PIMPON10", goals: 0 },
+            "jonas-tumiri": { name: "Jonas Tumiri", team: "PIMPON10", goals: 0 },
+            "miguel-mamani": { name: "Miguel Mamani", team: "PIMPON10", goals: 0 },
+            "ronaldo-aviles": { name: "Ronaldo Avilés", team: "CARNICERIA FC", shirt: null, goals: 3 },
+            "erick-rojas": { name: "Erick Rojas", team: "CARNICERIA FC", goals: 5, yellowCards: 1 },
+            "frank-bautista": { name: "Frank Bautista", team: "CARNICERIA FC", goals: 4 },
+            "randy-rocha": { name: "Randy Rocha", team: "CARNICERIA FC", goals: 1 },
+            "jerson-vargas": { name: "Jerson Vargas", team: "CARNICERIA FC", goals: 0 },
+            "paul-ortiz": { name: "Paul Ortiz", team: "CARNICERIA FC", goals: 0 },
+            "nicolas-rodriguez": { name: "Nicolás Rodríguez", team: "CARNICERIA FC", goals: 0 }
+        },
+        hasArmband: { "PIMPON10": false, "CARNICERIA FC": true },
+        hasBall: { "PIMPON10": true, "CARNICERIA FC": true },
+        captainSigned: { "PIMPON10": true, "CARNICERIA FC": false },
+        fines: {
+            "PIMPON10": { cintillo: 10 },
+            "CARNICERIA FC": { amarillas: 5, firma: 10 }
+        }
     }
 });
 
